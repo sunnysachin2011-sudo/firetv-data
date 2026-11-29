@@ -1,36 +1,36 @@
 {
-  "date": "2026-11-28",
-  "generated": "2026-11-28T06:53:11+01:00",
+  "date": "2026-11-29",
+  "generated": "2026-11-29T07:01:57+01:00",
   "news": [
     {
       "region": "India",
-      "headline": "Cabinet clears revised delimitation bill, reports say",
-      "summary": "Reports say the Cabinet approved a 50% rise in Lok Sabha seats for every state, with state shares frozen until 2051. The bill goes to a special sitting from Nov 30.",
-      "headline_hi": "कैबिनेट ने नया परिसीमन बिल मंज़ूर किया: रिपोर्ट",
-      "summary_hi": "रिपोर्टों के मुताबिक कैबिनेट ने हर राज्य की लोकसभा सीटें 50% बढ़ाने और 2051 तक राज्यों का हिस्सा स्थिर रखने को मंज़ूरी दी। बिल 30 नवंबर से विशेष सत्र में आएगा।",
-      "headline_de": "Kabinett billigt neues Wahlkreis-Gesetz, so Berichte",
-      "summary_de": "Laut Berichten billigte das Kabinett 50 % mehr Lok-Sabha-Sitze für jeden Bundesstaat, die Anteile der Staaten bleiben bis 2051 fest. Das Gesetz kommt ab 30. Nov. in eine Sondersitzung.",
-      "source": "https://www.greaterkashmir.com/national/union-cabinet-clears-revised-bills-on-delimitation-womens-quota-12847516"
+      "headline": "Opposition split as delimitation bill heads to Parliament",
+      "summary": "INDIA bloc leaders met at Kharge's home on Saturday to plan their stand before Monday's special session. DMK, AAP and BJD stayed away, and the DMK says it backs the bill.",
+      "headline_hi": "परिसीमन बिल से पहले विपक्ष में फूट, सोमवार से विशेष सत्र",
+      "summary_hi": "इंडिया गठबंधन के नेता शनिवार को खड़गे के घर रणनीति बनाने के लिए मिले। डीएमके, आप और बीजद नहीं आए, और डीएमके ने बिल का समर्थन किया है।",
+      "headline_de": "Opposition uneins vor Abstimmung über Wahlkreisreform",
+      "summary_de": "Die INDIA-Allianz traf sich am Samstag bei Kharge, um ihre Linie vor der Sondersitzung ab Montag festzulegen. DMK, AAP und BJD blieben fern; die DMK unterstützt den Entwurf.",
+      "source": "https://www.theweek.in/news/india/2026/11/28/india-bloc-parliament-strategy-meeting-delimitation.html"
     },
     {
       "region": "Germany",
-      "headline": "Bundestag passes record 2027 budget with €210bn debt",
-      "summary": "MPs voted 317 to 260 for a €556bn budget with about €210bn of new borrowing, the second highest ever. Defence spending rises to nearly €110bn.",
-      "headline_hi": "बुंडेसटाग ने 210 अरब यूरो कर्ज़ वाला रिकॉर्ड बजट पास किया",
-      "summary_hi": "सांसदों ने 317 के मुकाबले 260 वोटों से 556 अरब यूरो का बजट पास किया, जिसमें करीब 210 अरब यूरो का नया कर्ज़ है। रक्षा खर्च बढ़कर लगभग 110 अरब यूरो होगा।",
-      "headline_de": "Bundestag beschließt Rekordetat 2027 mit 210 Mrd. Schulden",
-      "summary_de": "Mit 317 zu 260 Stimmen billigte der Bundestag einen Etat von 556 Mrd. Euro mit rund 210 Mrd. Euro neuen Schulden, dem zweithöchsten Wert je. Die Verteidigungsausgaben steigen auf fast 110 Mrd.",
+      "headline": "Bundestag passes 2027 budget with record defence spending",
+      "summary": "The Bundestag approved the 2027 budget 317-260 on Friday: about €556bn spending, €210bn new borrowing and nearly €140bn for defence. Finance Minister Klingbeil warned of sacrifices ahead.",
+      "headline_hi": "बुंडेसटाग ने 2027 का बजट पास किया, रक्षा खर्च रिकॉर्ड",
+      "summary_hi": "शुक्रवार को बुंडेसटाग ने 317-260 वोट से 2027 का बजट मंज़ूर किया: करीब 556 अरब यूरो खर्च, 210 अरब नया कर्ज़ और लगभग 140 अरब रक्षा पर। वित्त मंत्री क्लिंगबाइल ने त्याग की चेतावनी दी।",
+      "headline_de": "Bundestag beschließt Haushalt 2027 mit Rekord-Wehretat",
+      "summary_de": "Der Bundestag billigte am Freitag den Haushalt 2027 mit 317 zu 260 Stimmen: rund 556 Mrd. Euro Ausgaben, 210 Mrd. neue Schulden, fast 140 Mrd. für Verteidigung. Finanzminister Klingbeil sprach von nötigen Opfern.",
       "source": "https://www.euronews.com/2026/11/27/german-bundestag-approves-record-2027-budget-as-borrowing-hits-210bn"
     },
     {
       "region": "World",
-      "headline": "Taiwan votes in local elections watched by Beijing",
-      "summary": "Voters pick mayors and councils in 22 cities and counties, a test for President Lai's DPP against the KMT. Results are expected Saturday evening.",
-      "headline_hi": "ताइवान में स्थानीय चुनाव, बीजिंग की नज़र",
-      "summary_hi": "22 शहरों और काउंटियों में मेयर और परिषदें चुनी जा रही हैं। यह राष्ट्रपति लाई की डीपीपी और विपक्षी केएमटी के बीच परीक्षा है। नतीजे शनिवार शाम आने की उम्मीद है।",
-      "headline_de": "Taiwan wählt Kommunen – Peking schaut genau hin",
-      "summary_de": "In 22 Städten und Landkreisen werden Bürgermeister und Räte gewählt, ein Test für Präsident Lais DPP gegen die KMT. Ergebnisse werden am Samstagabend erwartet.",
-      "source": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders"
+      "headline": "Iran says tanker hit mine and caught fire near Hormuz",
+      "summary": "Iran's navy says an oil tanker struck a naval mine and caught fire east of the Strait of Hormuz late Saturday; the claim is unverified. Tehran says the strait stays shut until its demands are met.",
+      "headline_hi": "ईरान का दावा: होर्मुज़ के पास टैंकर बारूदी सुरंग से टकराया",
+      "summary_hi": "ईरानी नौसेना के मुताबिक शनिवार देर रात होर्मुज़ के पूर्व में एक तेल टैंकर समुद्री बारूदी सुरंग से टकराकर जल उठा; दावा अपुष्ट है। तेहरान कहता है कि मांगें पूरी होने तक जलडमरूमध्य बंद रहेगा।",
+      "headline_de": "Iran: Tanker läuft nahe Hormus auf Mine und brennt",
+      "summary_de": "Irans Marine meldet, ein Öltanker sei Samstagnacht östl. der Straße von Hormus auf eine Seemine gelaufen und in Brand geraten; unbestätigt. Teheran will die Straße geschlossen halten, bis seine Forderungen erfüllt sind.",
+      "source": "https://www.aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754"
     }
   ]
 }
