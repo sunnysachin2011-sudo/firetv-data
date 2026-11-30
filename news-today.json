@@ -1,36 +1,36 @@
 {
-  "date": "2026-11-29",
-  "generated": "2026-11-29T07:01:57+01:00",
+  "date": "2026-11-30",
+  "generated": "2026-11-30T06:59:56+01:00",
   "news": [
     {
       "region": "India",
-      "headline": "Opposition split as delimitation bill heads to Parliament",
-      "summary": "INDIA bloc leaders met at Kharge's home on Saturday to plan their stand before Monday's special session. DMK, AAP and BJD stayed away, and the DMK says it backs the bill.",
-      "headline_hi": "परिसीमन बिल से पहले विपक्ष में फूट, सोमवार से विशेष सत्र",
-      "summary_hi": "इंडिया गठबंधन के नेता शनिवार को खड़गे के घर रणनीति बनाने के लिए मिले। डीएमके, आप और बीजद नहीं आए, और डीएमके ने बिल का समर्थन किया है।",
-      "headline_de": "Opposition uneins vor Abstimmung über Wahlkreisreform",
-      "summary_de": "Die INDIA-Allianz traf sich am Samstag bei Kharge, um ihre Linie vor der Sondersitzung ab Montag festzulegen. DMK, AAP und BJD blieben fern; die DMK unterstützt den Entwurf.",
-      "source": "https://www.theweek.in/news/india/2026/11/28/india-bloc-parliament-strategy-meeting-delimitation.html"
+      "headline": "Parliament opens special session on delimitation bill",
+      "summary": "A four-day session starts Monday with bills to expand the Lok Sabha by 50% and reserve 33% of seats for women. DMK and NCP(SP) have signalled support, per reports.",
+      "headline_hi": "परिसीमन बिल पर संसद का विशेष सत्र आज से शुरू",
+      "summary_hi": "चार दिन के सत्र में लोकसभा सीटें 50% बढ़ाने और महिलाओं को 33% आरक्षण देने वाले बिल आएँगे। रिपोर्टों के अनुसार डीएमके और एनसीपी (एसपी) समर्थन के संकेत दे चुके हैं।",
+      "headline_de": "Sondersitzung des Parlaments zur Wahlkreisreform",
+      "summary_de": "Viertägige Sitzung ab Montag mit Gesetzen, die das Unterhaus um 50 % vergrößern und 33 % der Sitze für Frauen reservieren. DMK und NCP(SP) signalisieren laut Berichten Zustimmung.",
+      "source": "https://ddnews.gov.in/en/centre-to-introduce-constitution-132nd-amendment-bill-on-delimitation-womens-quota-in-lok-sabha-today/"
     },
     {
       "region": "Germany",
-      "headline": "Bundestag passes 2027 budget with record defence spending",
-      "summary": "The Bundestag approved the 2027 budget 317-260 on Friday: about €556bn spending, €210bn new borrowing and nearly €140bn for defence. Finance Minister Klingbeil warned of sacrifices ahead.",
-      "headline_hi": "बुंडेसटाग ने 2027 का बजट पास किया, रक्षा खर्च रिकॉर्ड",
-      "summary_hi": "शुक्रवार को बुंडेसटाग ने 317-260 वोट से 2027 का बजट मंज़ूर किया: करीब 556 अरब यूरो खर्च, 210 अरब नया कर्ज़ और लगभग 140 अरब रक्षा पर। वित्त मंत्री क्लिंगबाइल ने त्याग की चेतावनी दी।",
-      "headline_de": "Bundestag beschließt Haushalt 2027 mit Rekord-Wehretat",
-      "summary_de": "Der Bundestag billigte am Freitag den Haushalt 2027 mit 317 zu 260 Stimmen: rund 556 Mrd. Euro Ausgaben, 210 Mrd. neue Schulden, fast 140 Mrd. für Verteidigung. Finanzminister Klingbeil sprach von nötigen Opfern.",
-      "source": "https://www.euronews.com/2026/11/27/german-bundestag-approves-record-2027-budget-as-borrowing-hits-210bn"
+      "headline": "Economists tear into Schweitzer's pension draft",
+      "summary": "DIW chief Fratzscher and other economists say Labour Minister Schweitzer's draft lacks long-term funding and burdens the young. CDU/CSU also object; Schweitzer calls it a fair compromise.",
+      "headline_hi": "जर्मन पेंशन मसौदे पर अर्थशास्त्रियों की कड़ी आलोचना",
+      "summary_hi": "डीआईडब्ल्यू प्रमुख फ्रात्शर और अन्य अर्थशास्त्री कहते हैं कि श्रम मंत्री श्वाइत्सर के मसौदे में लंबी अवधि का वित्त नहीं है और बोझ युवाओं पर पड़ेगा। सीडीयू/सीएसयू भी असहमत हैं।",
+      "headline_de": "Ökonomen zerpflücken Schweitzers Rentenentwurf",
+      "summary_de": "DIW-Chef Fratzscher und weitere Ökonomen bemängeln, dass dem Entwurf von Arbeitsminister Schweitzer die langfristige Finanzierung fehlt und er die Jungen belastet. Auch die Union widerspricht.",
+      "source": "https://www.tagesspiegel.de/politik/dpa-burdet-die-lasten-zu-sehr-der-jungeren-generation-auf-okonomen-zerpflucken-rentenkonzept-von-alexander-schweitzer-16344298.html"
     },
     {
       "region": "World",
-      "headline": "Iran says tanker hit mine and caught fire near Hormuz",
-      "summary": "Iran's navy says an oil tanker struck a naval mine and caught fire east of the Strait of Hormuz late Saturday; the claim is unverified. Tehran says the strait stays shut until its demands are met.",
-      "headline_hi": "ईरान का दावा: होर्मुज़ के पास टैंकर बारूदी सुरंग से टकराया",
-      "summary_hi": "ईरानी नौसेना के मुताबिक शनिवार देर रात होर्मुज़ के पूर्व में एक तेल टैंकर समुद्री बारूदी सुरंग से टकराकर जल उठा; दावा अपुष्ट है। तेहरान कहता है कि मांगें पूरी होने तक जलडमरूमध्य बंद रहेगा।",
-      "headline_de": "Iran: Tanker läuft nahe Hormus auf Mine und brennt",
-      "summary_de": "Irans Marine meldet, ein Öltanker sei Samstagnacht östl. der Straße von Hormus auf eine Seemine gelaufen und in Brand geraten; unbestätigt. Teheran will die Straße geschlossen halten, bis seine Forderungen erfüllt sind.",
-      "source": "https://www.aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754"
+      "headline": "Spain's right wins snap election, Sánchez concedes",
+      "summary": "Feijóo's PP won 135 seats and Vox 52 with about 98% counted, enough for a majority together. Sánchez conceded and congratulated Feijóo, who must now decide Vox's role.",
+      "headline_hi": "स्पेन चुनाव में दक्षिणपंथी जीते, सांचेज़ ने हार मानी",
+      "summary_hi": "करीब 98% गिनती के बाद फेइखो की पीपी को 135 और वॉक्स को 52 सीटें मिलीं, जो मिलकर बहुमत हैं। सांचेज़ ने हार मानकर फेइखो को बधाई दी, जिन्हें अब वॉक्स की भूमिका तय करनी है।",
+      "headline_de": "Spaniens Rechte gewinnt Wahl, Sánchez räumt Niederlage ein",
+      "summary_de": "Feijóos PP kam auf 135 Sitze, Vox auf 52 (rund 98 % ausgezählt), zusammen eine Mehrheit. Sánchez räumte die Niederlage ein und gratulierte Feijóo, der nun über die Rolle von Vox entscheiden muss.",
+      "source": "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054"
     }
   ]
 }
