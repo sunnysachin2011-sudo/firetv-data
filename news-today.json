@@ -1,36 +1,36 @@
 {
-  "date": "2026-11-30",
-  "generated": "2026-11-30T06:59:56+01:00",
+  "date": "2026-12-01",
+  "generated": "2026-12-01T06:57:02+01:00",
   "news": [
     {
       "region": "India",
-      "headline": "Parliament opens special session on delimitation bill",
-      "summary": "A four-day session starts Monday with bills to expand the Lok Sabha by 50% and reserve 33% of seats for women. DMK and NCP(SP) have signalled support, per reports.",
-      "headline_hi": "परिसीमन बिल पर संसद का विशेष सत्र आज से शुरू",
-      "summary_hi": "चार दिन के सत्र में लोकसभा सीटें 50% बढ़ाने और महिलाओं को 33% आरक्षण देने वाले बिल आएँगे। रिपोर्टों के अनुसार डीएमके और एनसीपी (एसपी) समर्थन के संकेत दे चुके हैं।",
-      "headline_de": "Sondersitzung des Parlaments zur Wahlkreisreform",
-      "summary_de": "Viertägige Sitzung ab Montag mit Gesetzen, die das Unterhaus um 50 % vergrößern und 33 % der Sitze für Frauen reservieren. DMK und NCP(SP) signalisieren laut Berichten Zustimmung.",
-      "source": "https://ddnews.gov.in/en/centre-to-introduce-constitution-132nd-amendment-bill-on-delimitation-womens-quota-in-lok-sabha-today/"
+      "headline": "Lok Sabha votes today on bill to expand House to 850 seats",
+      "summary": "The Constitution (132nd Amendment) Bill would raise Lok Sabha seats from 543 to up to 850 and bring in the 33% women's quota from 2029. PM Modi speaks at 3 PM, the vote is at 4 PM and needs two-thirds.",
+      "headline_hi": "लोकसभा में आज 850 सीटों वाले परिसीमन बिल पर वोट",
+      "summary_hi": "संविधान (132वाँ संशोधन) बिल से लोकसभा की सीटें 543 से बढ़कर 850 तक हो सकती हैं और 2029 से 33% महिला आरक्षण लागू होगा। पीएम मोदी 3 बजे बोलेंगे, 4 बजे वोट, दो-तिहाई बहुमत ज़रूरी।",
+      "headline_de": "Lok Sabha stimmt heute über Ausbau auf 850 Sitze ab",
+      "summary_de": "Die 132. Verfassungsänderung würde die Lok Sabha von 543 auf bis zu 850 Sitze vergrößern und ab 2029 eine Frauenquote von 33 % einführen. Modi spricht um 15 Uhr, um 16 Uhr wird abgestimmt; nötig sind zwei Drittel.",
+      "source": "https://www.india.com/news/india/parliament-live-lok-sabha-to-resume-debate-on-delimitation-bills-today-pm-modi-to-address-at-3-pm-voting-at-4-pm-8549431/"
     },
     {
       "region": "Germany",
-      "headline": "Economists tear into Schweitzer's pension draft",
-      "summary": "DIW chief Fratzscher and other economists say Labour Minister Schweitzer's draft lacks long-term funding and burdens the young. CDU/CSU also object; Schweitzer calls it a fair compromise.",
-      "headline_hi": "जर्मन पेंशन मसौदे पर अर्थशास्त्रियों की कड़ी आलोचना",
-      "summary_hi": "डीआईडब्ल्यू प्रमुख फ्रात्शर और अन्य अर्थशास्त्री कहते हैं कि श्रम मंत्री श्वाइत्सर के मसौदे में लंबी अवधि का वित्त नहीं है और बोझ युवाओं पर पड़ेगा। सीडीयू/सीएसयू भी असहमत हैं।",
-      "headline_de": "Ökonomen zerpflücken Schweitzers Rentenentwurf",
-      "summary_de": "DIW-Chef Fratzscher und weitere Ökonomen bemängeln, dass dem Entwurf von Arbeitsminister Schweitzer die langfristige Finanzierung fehlt und er die Jungen belastet. Auch die Union widerspricht.",
-      "source": "https://www.tagesspiegel.de/politik/dpa-burdet-die-lasten-zu-sehr-der-jungeren-generation-auf-okonomen-zerpflucken-rentenkonzept-von-alexander-schweitzer-16344298.html"
+      "headline": "Coalition pension talks run late with no result announced",
+      "summary": "Leading CDU/CSU and SPD politicians met for hours at the Chancellery on Monday night to find a compromise on pension reform. No details or interim results were made public; talks continue.",
+      "headline_hi": "जर्मन गठबंधन की पेंशन वार्ता देर रात तक, नतीजा नहीं",
+      "summary_hi": "सीडीयू/सीएसयू और एसपीडी के बड़े नेता सोमवार रात चांसलर कार्यालय में घंटों पेंशन सुधार पर समझौता खोजते रहे। कोई ब्यौरा या नतीजा सार्वजनिक नहीं हुआ; बातचीत जारी है।",
+      "headline_de": "Koalition ringt bis spät um Rentenkompromiss, kein Ergebnis",
+      "summary_de": "Führende Politiker von Union und SPD haben am Montagabend im Kanzleramt stundenlang nach einem Kompromiss bei der Rentenreform gesucht. Details oder Zwischenergebnisse wurden nicht bekannt; die Gespräche gehen weiter.",
+      "source": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     },
     {
       "region": "World",
-      "headline": "Spain's right wins snap election, Sánchez concedes",
-      "summary": "Feijóo's PP won 135 seats and Vox 52 with about 98% counted, enough for a majority together. Sánchez conceded and congratulated Feijóo, who must now decide Vox's role.",
-      "headline_hi": "स्पेन चुनाव में दक्षिणपंथी जीते, सांचेज़ ने हार मानी",
-      "summary_hi": "करीब 98% गिनती के बाद फेइखो की पीपी को 135 और वॉक्स को 52 सीटें मिलीं, जो मिलकर बहुमत हैं। सांचेज़ ने हार मानकर फेइखो को बधाई दी, जिन्हें अब वॉक्स की भूमिका तय करनी है।",
-      "headline_de": "Spaniens Rechte gewinnt Wahl, Sánchez räumt Niederlage ein",
-      "summary_de": "Feijóos PP kam auf 135 Sitze, Vox auf 52 (rund 98 % ausgezählt), zusammen eine Mehrheit. Sánchez räumte die Niederlage ein und gratulierte Feijóo, der nun über die Rolle von Vox entscheiden muss.",
-      "source": "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054"
+      "headline": "Spain's conservatives win election, need far-right Vox",
+      "summary": "The PP won 132 seats and Vox 52 in Sunday's vote, giving the right 184 seats, above the 176 majority; the Socialists took 116. Pedro Sánchez conceded; the new parliament meets on 23 December.",
+      "headline_hi": "स्पेन चुनाव: कंज़र्वेटिव जीते, सरकार के लिए वॉक्स ज़रूरी",
+      "summary_hi": "रविवार के चुनाव में पीपी को 132 और वॉक्स को 52 सीटें मिलीं, यानी दक्षिणपंथी खेमे के पास 184 सीटें, बहुमत 176 से ज़्यादा; सोशलिस्टों को 116। पेड्रो सांचेज़ ने हार मानी; नई संसद 23 दिसंबर को बैठेगी।",
+      "headline_de": "Spaniens Konservative gewinnen Wahl, brauchen Vox",
+      "summary_de": "Die PP holte am Sonntag 132 Sitze, Vox 52; zusammen 184 und damit über der Mehrheit von 176. Die Sozialisten kamen auf 116. Pedro Sánchez räumte die Niederlage ein; das neue Parlament tritt am 23. Dezember zusammen.",
+      "source": "https://www.ibtimes.co.uk/spain-election-feijoo-vox-government-influence-1835545"
     }
   ]
 }
