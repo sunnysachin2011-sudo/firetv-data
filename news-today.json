@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-03",
-  "generated": "2026-12-03T06:59:14+01:00",
+  "date": "2026-12-04",
+  "generated": "2026-12-04T06:57:03+01:00",
   "news": [
     {
       "region": "India",
-      "headline": "Rajya Sabha votes today on Delimitation Bill",
-      "summary": "The upper house votes Thursday on the bills that add 50% more seats and reserve a third for women. The NDA says it has the two-thirds numbers; Congress and TMC oppose the seat redraw.",
-      "headline_hi": "राज्यसभा में आज परिसीमन बिल पर वोटिंग",
-      "summary_hi": "राज्यसभा गुरुवार को उन बिलों पर वोट करेगी जो सीटें 50% बढ़ाते हैं और एक-तिहाई महिलाओं के लिए रखते हैं। NDA का दावा है कि उसके पास दो-तिहाई संख्या है; कांग्रेस और TMC विरोध में हैं।",
-      "headline_de": "Rajya Sabha stimmt heute über Wahlkreisreform ab",
-      "summary_de": "Das Oberhaus stimmt am Donnerstag über Gesetze ab, die 50 % mehr Sitze schaffen und ein Drittel für Frauen reservieren. Die NDA sagt, sie habe die Zweidrittelmehrheit; Kongress und TMC lehnen den Neuzuschnitt ab.",
-      "source": "https://www.india.com/news/india/special-parliament-session-rajya-sabha-lok-sabha-ncp-aiadmk-brs-bjd-ysrcp-bjp-congress-amit-shah-mallikarjun-kharge-delimitation-women-reservation-8549995/"
+      "headline": "Rajya Sabha clears delimitation and women's quota bill",
+      "summary": "The upper house passed the 132nd Constitution Amendment 177-65, after the Lok Sabha's 363-166 vote. It links 33% seats for women to a new delimitation and raises the Lok Sabha to 850 seats.",
+      "headline_hi": "राज्यसभा में परिसीमन और महिला आरक्षण बिल पास",
+      "summary_hi": "132वाँ संविधान संशोधन राज्यसभा में 177-65 से पास हुआ, लोकसभा में 363-166 से पास हो चुका था। महिलाओं की 33% सीटें नए परिसीमन से जुड़ीं, लोकसभा 850 सीटों की होगी।",
+      "headline_de": "Rajya Sabha billigt Wahlkreis- und Frauenquoten-Gesetz",
+      "summary_de": "Das Oberhaus nahm die 132. Verfassungsänderung mit 177 zu 65 Stimmen an, nach 363 zu 166 im Unterhaus. Sie koppelt 33 % Frauensitze an eine neue Wahlkreiseinteilung und vergrößert die Lok Sabha auf 850 Sitze.",
+      "source": "https://www.theweek.in/news/india/2026/12/03/parliament-passes-women-reservation-bill.html"
     },
     {
       "region": "Germany",
-      "headline": "Saxony-Anhalt set to vote on first AfD state premier",
-      "summary": "The state parliament elects a premier on 8 December; AfD candidate Ulrich Siegmund needs 42 votes but his party has 39. Merkel called such a win a watershed; the CDU plans to skip the first ballot.",
-      "headline_hi": "सैक्सनी-अनहाल्ट में पहले AfD मुख्यमंत्री पर वोट की तैयारी",
-      "summary_hi": "राज्य संसद 8 दिसंबर को मुख्यमंत्री चुनेगी; AfD उम्मीदवार उलरिष ज़ीगमुंड को 42 वोट चाहिए, पार्टी के पास 39 हैं। मर्केल ने इसे बड़ा मोड़ बताया; CDU पहले दौर से दूर रहेगी।",
-      "headline_de": "Sachsen-Anhalt vor Wahl des ersten AfD-Ministerpräsidenten",
-      "summary_de": "Der Landtag wählt am 8. Dezember; AfD-Kandidat Ulrich Siegmund braucht 42 Stimmen, seine Fraktion hat 39. Merkel nannte eine Wahl einen Einschnitt; die CDU will dem ersten Wahlgang fernbleiben.",
-      "source": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-100.html"
+      "headline": "Berlin summons Russian envoy after Kyiv embassy hit",
+      "summary": "A Russian drone attack damaged the German embassy in Kyiv; no staff were hurt. Germany summoned Russia's ambassador and promised Ukraine more IRIS-T air-defence missiles. Russia disputes blame.",
+      "headline_hi": "कीव दूतावास पर हमला, जर्मनी ने रूसी राजदूत को तलब किया",
+      "summary_hi": "रूसी ड्रोन हमले से कीव में जर्मन दूतावास को नुकसान हुआ, कोई कर्मचारी घायल नहीं। जर्मनी ने रूसी राजदूत को बुलाया और यूक्रेन को और IRIS-T मिसाइलें देने का वादा किया। रूस आरोप नकारता है।",
+      "headline_de": "Berlin bestellt Russlands Botschafter nach Kiew-Angriff ein",
+      "summary_de": "Eine russische Drohne beschädigte die deutsche Botschaft in Kiew; niemand wurde verletzt. Berlin bestellte den Botschafter ein und sagte der Ukraine weitere IRIS-T-Raketen zu. Russland weist die Schuld zurück.",
+      "source": "https://sg.news.yahoo.com/berlin-summons-russian-envoy-pledges-204738863.html"
     },
     {
       "region": "World",
-      "headline": "Poland asks NATO to shoot down Russian missiles",
-      "summary": "After three Russian missiles hit Polish soil last month, Warsaw asked NATO allies to intercept missiles and drones before they land. Rubio warned of a wider war; NATO chief Rutte said there is no consensus.",
-      "headline_hi": "पोलैंड ने NATO से रूसी मिसाइलें गिराने को कहा",
-      "summary_hi": "पिछले महीने तीन रूसी मिसाइलें पोलैंड में गिरने के बाद वारसॉ ने NATO देशों से मिसाइलें और ड्रोन पहले ही रोकने को कहा। रुबियो ने बड़े युद्ध की चेतावनी दी; NATO प्रमुख रुटे ने कहा सहमति नहीं है।",
-      "headline_de": "Polen will, dass die NATO russische Raketen abschießt",
-      "summary_de": "Nachdem im November drei russische Raketen Polen trafen, bat Warschau die NATO-Partner, Raketen und Drohnen vorab abzufangen. Rubio warnte vor einem größeren Krieg; NATO-Chef Rutte sieht keinen Konsens.",
-      "source": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
+      "headline": "Nvidia chief admits chips were smuggled, in Senate grilling",
+      "summary": "Jensen Huang told a US Senate committee that computers with Nvidia chips are being smuggled, but denied passing secrets to a Singapore executive. Senators may subpoena the commerce secretary.",
+      "headline_hi": "सीनेट में एनवीडिया प्रमुख ने चिप तस्करी मानी",
+      "summary_hi": "जेन्सन हुआंग ने अमेरिकी सीनेट समिति में कहा कि एनवीडिया चिप वाले कंप्यूटरों की तस्करी हो रही है, पर सिंगापुर की अधिकारी को गुप्त जानकारी देने से इनकार किया। सीनेटर वाणिज्य मंत्री को समन दे सकते हैं।",
+      "headline_de": "Nvidia-Chef räumt im Senat Chip-Schmuggel ein",
+      "summary_de": "Jensen Huang sagte im US-Senat, dass Rechner mit Nvidia-Chips geschmuggelt werden, bestritt aber, einer Managerin aus Singapur Geheimnisse gegeben zu haben. Senatoren erwägen eine Vorladung des Handelsministers.",
+      "source": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
     }
   ]
 }
