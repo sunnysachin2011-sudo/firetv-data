@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-04",
-  "generated": "2026-12-04T06:57:03+01:00",
+  "date": "2026-12-05",
+  "generated": "2026-12-05T06:58:06+01:00",
   "news": [
     {
       "region": "India",
-      "headline": "Rajya Sabha clears delimitation and women's quota bill",
-      "summary": "The upper house passed the 132nd Constitution Amendment 177-65, after the Lok Sabha's 363-166 vote. It links 33% seats for women to a new delimitation and raises the Lok Sabha to 850 seats.",
-      "headline_hi": "राज्यसभा में परिसीमन और महिला आरक्षण बिल पास",
-      "summary_hi": "132वाँ संविधान संशोधन राज्यसभा में 177-65 से पास हुआ, लोकसभा में 363-166 से पास हो चुका था। महिलाओं की 33% सीटें नए परिसीमन से जुड़ीं, लोकसभा 850 सीटों की होगी।",
-      "headline_de": "Rajya Sabha billigt Wahlkreis- und Frauenquoten-Gesetz",
-      "summary_de": "Das Oberhaus nahm die 132. Verfassungsänderung mit 177 zu 65 Stimmen an, nach 363 zu 166 im Unterhaus. Sie koppelt 33 % Frauensitze an eine neue Wahlkreiseinteilung und vergrößert die Lok Sabha auf 850 Sitze.",
-      "source": "https://www.theweek.in/news/india/2026/12/03/parliament-passes-women-reservation-bill.html"
+      "headline": "RBI raises repo rate by 50 bps to 6% as inflation rises",
+      "summary": "The central bank lifted its key rate from 5.5% to 6% on Friday, its biggest hike since 2022, after October inflation reached 6.09%. It kept a tightening stance and raised its FY27 growth forecast to 7.5%.",
+      "headline_hi": "महँगाई बढ़ी, RBI ने रेपो रेट 50 बेसिस पॉइंट बढ़ाकर 6% किया",
+      "summary_hi": "रिज़र्व बैंक ने शुक्रवार को मुख्य दर 5.5% से बढ़ाकर 6% की, जो 2022 के बाद सबसे बड़ी बढ़ोतरी है। अक्टूबर में महँगाई 6.09% रही। FY27 के लिए विकास अनुमान बढ़ाकर 7.5% किया गया।",
+      "headline_de": "Indiens Zentralbank hebt Leitzins um 50 Punkte auf 6 %",
+      "summary_de": "Die RBI erhöhte den Leitzins am Freitag von 5,5 auf 6 %, die stärkste Anhebung seit 2022, nachdem die Inflation im Oktober 6,09 % erreichte. Die Wachstumsprognose für 2026/27 stieg auf 7,5 %.",
+      "source": "https://theopenpress.in/article/rbi-hikes-repo-rate-50-basis-points-6-percent-home-loan-emis-rise"
     },
     {
       "region": "Germany",
-      "headline": "Berlin summons Russian envoy after Kyiv embassy hit",
-      "summary": "A Russian drone attack damaged the German embassy in Kyiv; no staff were hurt. Germany summoned Russia's ambassador and promised Ukraine more IRIS-T air-defence missiles. Russia disputes blame.",
-      "headline_hi": "कीव दूतावास पर हमला, जर्मनी ने रूसी राजदूत को तलब किया",
-      "summary_hi": "रूसी ड्रोन हमले से कीव में जर्मन दूतावास को नुकसान हुआ, कोई कर्मचारी घायल नहीं। जर्मनी ने रूसी राजदूत को बुलाया और यूक्रेन को और IRIS-T मिसाइलें देने का वादा किया। रूस आरोप नकारता है।",
-      "headline_de": "Berlin bestellt Russlands Botschafter nach Kiew-Angriff ein",
-      "summary_de": "Eine russische Drohne beschädigte die deutsche Botschaft in Kiew; niemand wurde verletzt. Berlin bestellte den Botschafter ein und sagte der Ukraine weitere IRIS-T-Raketen zu. Russland weist die Schuld zurück.",
-      "source": "https://sg.news.yahoo.com/berlin-summons-russian-envoy-pledges-204738863.html"
+      "headline": "Coalition softens care-insurance reform before vote",
+      "summary": "CDU/CSU and SPD agreed on Friday to keep the 131-euro monthly relief allowance and respite-care benefits, with care level 1 protected until mid-2028. The Bundestag is to pass the law before Christmas.",
+      "headline_hi": "जर्मन सरकार ने वोट से पहले देखभाल बीमा सुधार नरम किया",
+      "summary_hi": "CDU/CSU और SPD ने शुक्रवार को तय किया कि 131 यूरो का मासिक राहत भत्ता और आराम-देखभाल लाभ बने रहेंगे; केयर लेवल 1 को 2028 के मध्य तक सुरक्षा मिलेगी। बुंडेसटाग क्रिसमस से पहले कानून पास करेगा।",
+      "headline_de": "Koalition entschärft Pflegereform vor der Abstimmung",
+      "summary_de": "Union und SPD einigten sich am Freitag: Der Entlastungsbetrag von 131 Euro und die Verhinderungspflege bleiben, Pflegegrad 1 ist bis Mitte 2028 geschützt. Der Bundestag soll das Gesetz vor Weihnachten beschließen.",
+      "source": "https://www.aerzteblatt.de/news/koalition-einigt-sich-auf-nachbesserungen-im-pflegegesetz-1ed7f972-acea-444b-ac99-4a3e34619fdc"
     },
     {
       "region": "World",
-      "headline": "Nvidia chief admits chips were smuggled, in Senate grilling",
-      "summary": "Jensen Huang told a US Senate committee that computers with Nvidia chips are being smuggled, but denied passing secrets to a Singapore executive. Senators may subpoena the commerce secretary.",
-      "headline_hi": "सीनेट में एनवीडिया प्रमुख ने चिप तस्करी मानी",
-      "summary_hi": "जेन्सन हुआंग ने अमेरिकी सीनेट समिति में कहा कि एनवीडिया चिप वाले कंप्यूटरों की तस्करी हो रही है, पर सिंगापुर की अधिकारी को गुप्त जानकारी देने से इनकार किया। सीनेटर वाणिज्य मंत्री को समन दे सकते हैं।",
-      "headline_de": "Nvidia-Chef räumt im Senat Chip-Schmuggel ein",
-      "summary_de": "Jensen Huang sagte im US-Senat, dass Rechner mit Nvidia-Chips geschmuggelt werden, bestritt aber, einer Managerin aus Singapur Geheimnisse gegeben zu haben. Senatoren erwägen eine Vorladung des Handelsministers.",
-      "source": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
+      "headline": "Five killed in incident at Russian nuclear centre in Sarov",
+      "summary": "Rosatom's VNIIEF institute said five staff died on Friday. Officials say radiation is normal and there is no risk to people; the cause is unverified, with Russian media pointing to a gunpowder blast.",
+      "headline_hi": "रूस के सारोव परमाणु केंद्र में हादसा, पाँच लोगों की मौत",
+      "summary_hi": "रोसाटॉम के VNIIEF संस्थान ने बताया कि शुक्रवार को पाँच कर्मचारी मारे गए। अधिकारियों के अनुसार रेडिएशन सामान्य है और लोगों को खतरा नहीं; कारण की पुष्टि नहीं, रूसी मीडिया बारूद विस्फोट बता रहा है।",
+      "headline_de": "Fünf Tote bei Vorfall im russischen Atomzentrum Sarow",
+      "summary_de": "Das Rosatom-Institut VNIIEF meldete am Freitag fünf tote Mitarbeiter. Behörden zufolge ist die Strahlung normal und niemand gefährdet; die Ursache ist unbestätigt, russische Medien nennen eine Schwarzpulver-Explosion.",
+      "source": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
     }
   ]
 }
